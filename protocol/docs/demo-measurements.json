@@ -1,0 +1,28 @@
+{
+  "proofBytes": 576,
+  "proofs": {
+    "full_spend": {
+      "proveMillis": 40186,
+      "proofBytes": 576,
+      "wallSeconds": 40.195,
+      "gasUsed": 506291
+    },
+    "scoped_spend": {
+      "proveMillis": 33811,
+      "proofBytes": 576,
+      "wallSeconds": 33.819,
+      "gasUsed": 513510
+    },
+    "rotate": {
+      "proveMillis": 33756,
+      "proofBytes": 576,
+      "wallSeconds": 33.763
+    },
+    "scoped_erc20": {
+      "proveMillis": 29814,
+      "proofBytes": 576,
+      "wallSeconds": 29.823,
+      "gasUsed": 511068
+    }
+  }
+}
